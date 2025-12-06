@@ -1,0 +1,14 @@
+import random
+
+# Randomly generate a list of 10 numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Shuffle the list of numbers
+random.shuffle(random_numbers)
+
+# Calculate the sum of the numbers in the list
+sum_of_numbers = sum(random_numbers)
+
+# Print out the list of numbers and the sum
+print("Random numbers:", random_numbers)
+print("Sum of numbers:", sum_of_numbers)
